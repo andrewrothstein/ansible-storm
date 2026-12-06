@@ -9,7 +9,7 @@
   ansible.builtin.include_role:
     name: andrewrothstein.temurin
   vars:
-    openjdk_app: jre
+    temurin_app: jre
 - name: Checking for install in {{ storm_install_dir }}
   become: true
   ansible.builtin.stat:
@@ -26,6 +26,11 @@
         dest: '{{ storm_tmp_tgz }}'
         mode: '644'
         checksum: '{{ storm_checksum }}'
+        timeout: 120
+      register: storm_download
+      until: storm_download is succeeded
+      retries: 5
+      delay: 15
     - name: Unarchive {{ storm_tmp_tgz }} to {{ storm_parent_dir }}
       become: true
       become_user: root

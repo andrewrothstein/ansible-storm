@@ -4,4 +4,4 @@
 - name: andrewrothstein.bash
   version: v1.2.2
 - name: andrewrothstein.temurin
-  version: 1.4.2
+  version: 2.2.4
