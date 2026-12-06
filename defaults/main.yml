@@ -1,5 +1,5 @@
 ---
-storm_ver: 2.6.1
+storm_ver: 3.2.0
 storm_mirror: https://www.apache.org/dist/storm
 storm_parent_dir: /usr/local
 storm_checksums:
@@ -23,3 +23,39 @@ storm_checksums:
   '2.4.0': sha512:5C2F7859CA17046A45A98FA54E6A34C7BDAEEA2107CD87346A1AD69822653C475D1E1C4732D42A6EDD7515B80B9C8642BE03AB219D7941753A7DB1505B8B287D
   # https://www.apache.org/dist/storm/apache-storm-2.6.1/apache-storm-2.6.1.tar.gz.sha512
   '2.6.1': sha512:186787a31b2e3aba5448a7411351e54e50a469a19eff241c665e11ff4177fe7a89ca70a3a37590422ee7d2f78cba6d90b29afc54acfc526994705faf25488dec
+  # https://downloads.apache.org/storm/apache-storm-2.6.2/apache-storm-2.6.2.tar.gz.sha512
+  '2.6.2': sha512:98149f1bb95ed57f9fad80c9335aedd4e4245187438b4a11e5b57bf39138105a21789cb0e3000dcf8aa559c8da443f0fe169793cdf265bdd0ee8c6d0df232c54
+  # https://downloads.apache.org/storm/apache-storm-2.6.3/apache-storm-2.6.3.tar.gz.sha512
+  '2.6.3': sha512:623267f07a2a604cf71622debbf2b3d2502f09784321877f00de87dbfa87900f38981796349af352bfdcad21e4a306fd8ae5f05da5271fb8b2d0087ffe62027c
+  # https://downloads.apache.org/storm/apache-storm-2.6.4/apache-storm-2.6.4.tar.gz.sha512
+  '2.6.4': sha512:c1fcecebae33dc29f76fcd1251feeab11c8a36a6ea9179eea450c0e942151cae24853d66aef9592d107a77d5277aa6e65aa0ffbc63cd69c9ffee24139d4c83eb
+  # https://downloads.apache.org/storm/apache-storm-2.7.0/apache-storm-2.7.0.tar.gz.sha512
+  '2.7.0': sha512:8601f42ff0be9063593d769c47b5300b8e43b3e0dcdb10f8527c94bf10f3dfaac18d7bc6af4c9072fd0cd5a884b66d1ce08a2cc70b4e6011d17a986ab88aca48
+  # https://downloads.apache.org/storm/apache-storm-2.7.1/apache-storm-2.7.1.tar.gz.sha512
+  '2.7.1': sha512:358f112538259339a48940478c4fb986dd0ca108013075d624807a89a2e3b59f47d3689ae2b53a8b58dcf5eda30aa444aa8257f954ec19fab8b52d0b9cea415c
+  # https://downloads.apache.org/storm/apache-storm-2.8.0/apache-storm-2.8.0.tar.gz.sha512
+  '2.8.0': sha512:dc5e71f715244dd8d92c4a3b8529c275ebf020ad2d617be0111745a0bce1ad98a344caebfda3cb71a25d0ed68e744736a540f69a7657091a8997cc13f0298657
+  # https://downloads.apache.org/storm/apache-storm-2.8.1/apache-storm-2.8.1.tar.gz.sha512
+  '2.8.1': sha512:afc1ecbd5ebf980372995e4c86741bfd8a08aa79e08e37ca4674c3733a3f230daa7c5080ae4c78d6f0c3b36570bf5716868525aacda8f4ff0d8a22dd4b26eba6
+  # https://downloads.apache.org/storm/apache-storm-2.8.2/apache-storm-2.8.2.tar.gz.sha512
+  '2.8.2': sha512:716e27bb411701849280080c8f7ad030d6ff2272afe5dfe0d4c1a4d052bcb0f1248a908c71a99b272a1499ff090f3de0f0697837a6a7ac33bfd220fae6fbdc0a
+  # https://downloads.apache.org/storm/apache-storm-2.8.3/apache-storm-2.8.3.tar.gz.sha512
+  '2.8.3': sha512:10d01258786625c46c1cbd2ed38b071c10fe9f46d56cabb2455295547eb50878a64332422d0592b229789707ec7205fdbf25d3d11581dfedc3411c2edfe4ecf7
+  # https://downloads.apache.org/storm/apache-storm-2.8.4/apache-storm-2.8.4.tar.gz.sha512
+  '2.8.4': sha512:66199b84c0ad02173d36881c8ac53494f289e59ed050ca5bf624c5bfe8abb76830d31bd1c1c26bd15aa721dd2237e301710b32535d1aa5d16e07596c134cf8fc
+  # https://downloads.apache.org/storm/apache-storm-2.8.5/apache-storm-2.8.5.tar.gz.sha512
+  '2.8.5': sha512:924c17f374a888aaee8d54d147ca4a334e8dd92800dd07fabd831ea1305938d01ec9efaa58a6a28eb698b78d0eaebb8ddc8a47b069da43e433921122a3ac4863
+  # https://downloads.apache.org/storm/apache-storm-2.8.6/apache-storm-2.8.6.tar.gz.sha512
+  '2.8.6': sha512:92faeef196811ed6db87d8c69d9938469982a646af2d210cab522a91fec43cfec9a172298bb4479d347c386d1af96a26b0c1ff3ffe208749f2d49a9f02f1e8ae
+  # https://downloads.apache.org/storm/apache-storm-2.8.7/apache-storm-2.8.7.tar.gz.sha512
+  '2.8.7': sha512:5d82716a1cc99543ccb7ab8143d436b1da0c476eb285d525428a8b07d305a55df62a3ab98974e61cf92c74cfde7ccd8aa5c37c4fd9ae8a9174be148adc3f3f14
+  # https://downloads.apache.org/storm/apache-storm-2.8.8/apache-storm-2.8.8.tar.gz.sha512
+  '2.8.8': sha512:075a165ac6f5f7d3284ff1fd46cfb0e30b63ed70b65ef59723c8c9c0d6107026ad25f5f86f45531837ceed22499f97fed81abf7018b02658e5d4c405e178a68a
+  # https://downloads.apache.org/storm/apache-storm-2.8.9/apache-storm-2.8.9.tar.gz.sha512
+  '2.8.9': sha512:f545c00e84136fd929b84673e15999bf9c31993d78dc6d06aa49f9cf41dfe45786d5564fb5dc2e70b8098b190dcf53092cd53503963d75b3b6384ba8a431a165
+  # https://downloads.apache.org/storm/apache-storm-3.0.0/apache-storm-3.0.0.tar.gz.sha512
+  '3.0.0': sha512:44a2206f453c1e3ca81dddc040e34b6176f94249290a9e2c3389458c630c27150efd9a45377134348d797a3d6e627971c937fc5daee036f96e0f6837c4799152
+  # https://downloads.apache.org/storm/apache-storm-3.1.0/apache-storm-3.1.0.tar.gz.sha512
+  '3.1.0': sha512:dbfe2de03e19ae4b6facd0b220db949f6efab0026ac51f45f5f220c035454d8293f188e6f41c2f948d07623f2551cc268e68d4d04692d69852e222159558e1f1
+  # https://downloads.apache.org/storm/apache-storm-3.2.0/apache-storm-3.2.0.tar.gz.sha512
+  '3.2.0': sha512:ae3eb9dfb2fd6e3ac094da5940756874fd6bea5a224da41bb342213c27c6ca94c65251f812430c815b799d5018181ba9dafbea1669e5cc92a6052f2d0ba7e1fe
