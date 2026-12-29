@@ -1,6 +1,8 @@
 ---
 storm_ver: 3.2.0
-storm_mirror: https://www.apache.org/dist/storm
+# The CDN only carries current releases. For an older version, override this with
+# https://archive.apache.org/dist/storm or a mirror you trust.
+storm_mirror: https://dlcdn.apache.org/storm
 storm_parent_dir: /usr/local
 storm_checksums:
   '1.0.5': sha256:27f1ba65994cd23a04dfce1cafe3f4332b80870e6b7330ede6df54126d18b2f5
